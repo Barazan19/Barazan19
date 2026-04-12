@@ -1,17 +1,75 @@
-## Bara Syahputra — Actuarial Data Engineer
+<div align="center">
 
-10+ years insurance domain · Building production-grade data pipelines
+# Bara Syahputra
 
-### Stack
-Python · Apache Airflow · dbt · BigQuery · PostgreSQL · Docker · GitHub Actions
+**Actuarial Data Engineer** · Jakarta, Indonesia · Open to Singapore & Remote
 
-### Current project
-insurance_data_platform — end-to-end ELT pipeline
-Medallion architecture (Bronze → Silver → Gold)
-Airflow · dbt · BigQuery · CI/CD
+![Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=flat&logo=apacheairflow&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat&logo=dbt&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-4285F4?style=flat&logo=googlebigquery&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 
-### Background
-Actuarial analyst → Data Engineer
-AIA Indonesia · Reinsurance · IFRS · Prophet modelling
+> *"The pipeline doesn't care about your assumptions — only your data."*
 
-"Data in, insight out."
+</div>
+
+---
+
+## About
+
+Actuarial analyst turned data engineer. 10+ years in insurance — life, reinsurance, IFRS, Prophet modelling. Now building production-grade ELT pipelines with modern data stack tools.
+
+Rare combo: deep insurance domain expertise + hands-on data engineering. I know what the data means, not just how to move it.
+
+---
+
+## Stack
+
+| Layer | Tool |
+|---|---|
+| Orchestration | Apache Airflow |
+| Transformation | dbt |
+| Cloud Warehouse | Google BigQuery |
+| Local DB | PostgreSQL |
+| Infrastructure | Docker, Docker Compose |
+| CI/CD | GitHub Actions |
+
+---
+
+## Architecture
+
+Medallion architecture · dbt tests · CI/CD on every push to main
+
+---
+
+## Projects
+
+### insurance_data_pipeline
+End-to-end ELT pipeline for insurance data — medallion architecture, 5 gold mart tables, 11 dbt automated tests
+
+`Airflow` `dbt` `BigQuery` `Docker` `GitHub Actions` `Python`
+
+### Auto-FRP
+Excel/VBA automation tool built in 2012 — still in production at BNI after 12+ years
+
+`VBA` `Excel` `Automation`
+
+---
+
+## Stats
+
+| | |
+|---|---|
+| Years in insurance | 10+ |
+| Tool in production | 12+ years |
+| Gold mart tables | 5 |
+| dbt tests | 11 |
+
+---
+
+<div align="center">
+<sub>From actuary to data engineer · Building one pipeline at a time</sub>
+</div>

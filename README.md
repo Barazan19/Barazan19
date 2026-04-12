@@ -1,13 +1,17 @@
-<h1 align="center">🔁</h1>
-<p align="center"><em>"the future state of the system will depend only on its current state and has no effect on its previous states."</em></p>
+## Bara Syahputra — Actuarial Data Engineer
 
----
+10+ years insurance domain · Building production-grade data pipelines
 
-🧠 Focused on state transitions, not history.  
-⏱️ Short memory, long vision.  
-📊 Data in, prediction out.  
+### Stack
+Python · Apache Airflow · dbt · BigQuery · PostgreSQL · Docker · GitHub Actions
 
-🧬 Building intelligent systems — one probability at a time.  
-🛠️ Python | ML | DL | BI Dev  
+### Current project
+insurance_data_platform — end-to-end ELT pipeline
+Medallion architecture (Bronze → Silver → Gold)
+Airflow · dbt · BigQuery · CI/CD
 
-⚙️ Projects reflect real-time decisions, not past paths.
+### Background
+Actuarial analyst → Data Engineer
+AIA Indonesia · Reinsurance · IFRS · Prophet modelling
+
+"Data in, insight out."

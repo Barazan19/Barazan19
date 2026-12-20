@@ -2,7 +2,7 @@
 
 # Bara Syahputra
 
-**Actuarial Data Engineer** · Jakarta, Indonesia · Open to Singapore & Remote
+**Analytics Engineer** · Jakarta, Indonesia · Open to Japan
 
 ![Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=flat&logo=apacheairflow&logoColor=white)
 ![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat&logo=dbt&logoColor=white)
@@ -20,7 +20,7 @@
 
 ## About
 
-Actuarial analyst turned data engineer. 10+ years in insurance — life, reinsurance, IFRS, Prophet modelling. Now building production-grade ELT pipelines with modern data stack tools.
+Analytics engineer for finance and insurance systems, with 13+ years in life insurance: reinsurance, IFRS and Prophet modelling. I build ELT pipelines with Airflow, dbt and BigQuery.
 
 Rare combo: deep insurance domain expertise + hands-on data engineering. I know what the data means, not just how to move it.
 
@@ -63,7 +63,7 @@ Excel/VBA automation tool built in 2012 — still in production at BNI after 12+
 
 | | |
 |---|---|
-| Years in insurance | 10+ |
+| Years in insurance | 13+ |
 | Tool in production | 12+ years |
 | Gold mart tables | 5 |
 | dbt tests | 11 |
@@ -71,5 +71,5 @@ Excel/VBA automation tool built in 2012 — still in production at BNI after 12+
 ---
 
 <div align="center">
-<sub>From actuary to data engineer · Building one pipeline at a time</sub>
+<sub>From actuary to analytics engineer · Building one pipeline at a time</sub>
 </div>
